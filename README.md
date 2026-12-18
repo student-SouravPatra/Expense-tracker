@@ -5,6 +5,7 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=GitHubPages&logoColor=white)](https://pages.github.com/)
 [![Vibe Coding](https://img.shields.io/badge/Methodology-Vibe%20Coding-purple?style=for-the-badge)](https://github.com/student-SouravPatra)
 
@@ -12,23 +13,23 @@
 
 ## 🎯 Overview
 
-A clean, responsive, and production-ready expense tracker that allows users to log daily expenses, categorize them, view running totals, and persist data across browser sessions. Built following the **one-feature-a-day** method from the Vibe Coding Guide by [@codingdil](https://instagram.com/codingdil).
+A clean, responsive, and production-ready expense tracker with **user login, dark mode, category charts, and AI-powered spending insights**. Built following the **one-feature-a-day** method from the Vibe Coding Guide by [@codingdil](https://instagram.com/codingdil).
 
-This is not just a tutorial project — it's implemented with professional code quality, clean architecture, and deployment-ready structure.
+This is a complete, deployable project with professional code quality, clean architecture, and all 7 days of features implemented.
 
 ---
 
-## 🚀 Features
+## 🚀 Features (All 7 Days Complete)
 
-| # | Feature | Status | Description |
-|---|---------|--------|-------------|
-| 1 | **Add Expense** | ✅ Complete | Type item name and amount, instantly add to tracking list |
-| 2 | **Categories** | ✅ Complete | Organize expenses by Food, Travel, Books, or Other |
-| 3 | **Running Total** | ✅ Complete | Automatic calculation of total spending |
-| 4 | **Data Persistence** | ✅ Complete | Expenses saved in browser (localStorage) — survive page refresh |
-| 5 | **Input Validation** | ✅ Complete | Rejects empty items, negative amounts, and invalid inputs |
-| 6 | **Responsive Design** | ✅ Complete | Mobile-friendly layout that works on all screen sizes |
-| 7 | **Clean UI/UX** | ✅ Complete | Modern card-based interface with intuitive interactions |
+| # | Feature | Day | Status | Description |
+|---|---------|-----|--------|-------------|
+| 1 | **Add Expense** | Day 1 | ✅ Complete | Type item name and amount, instantly add to tracking list |
+| 2 | **Categories** | Day 2 | ✅ Complete | Organize by Food, Travel, Books, or Other with emojis |
+| 3 | **Data Persistence** | Day 3 | ✅ Complete | Per-user localStorage — survives refresh, separate data per user |
+| 4 | **Login System** | Day 4 | ✅ Complete | User authentication with localStorage, multi-user support |
+| 5 | **Dark Mode** | Day 5 | ✅ Complete | Toggle between light/dark themes, persisted in browser |
+| 6 | **Category Chart** | Day 6 | ✅ Complete | Doughnut chart showing spending by category (Chart.js) |
+| 7 | **AI Summary** | Day 7 | ✅ Complete | Smart spending insights and recommendations |
 
 ---
 
@@ -36,7 +37,8 @@ This is not just a tutorial project — it's implemented with professional code 
 
 ```
 Frontend:  HTML5 | CSS3 | Vanilla JavaScript (ES6)
-Storage:   Browser localStorage
+Charts:    Chart.js (via CDN)
+Storage:   Browser localStorage (per-user)
 Deployment: GitHub Pages
 Methodology: Vibe Coding — One Feature a Day
 Version Control: Git + GitHub
@@ -48,11 +50,9 @@ Version Control: Git + GitHub
 
 ```
 expense-tracker/
-├── .github/
-│   └── workflows/              # CI/CD pipelines (future)
-├── index.html                  # Semantic HTML5 structure
-├── style.css                   # Modular, maintainable CSS
-├── script.js                   # Clean, commented JavaScript logic
+├── index.html                  # Semantic HTML5 (login, header, form, chart, AI card, list)
+├── style.css                   # Modular CSS with light/dark theme variables
+├── script.js                   # All 7 days of logic (auth, theme, chart, AI, CRUD)
 ├── prompts.md                  # Vibe Coding AI prompts for every stage
 ├── .gitignore                  # Git ignore rules
 └── README.md                   # Project documentation (this file)
@@ -79,29 +79,24 @@ xdg-open index.html       # Linux
 
 Or simply double-click `index.html` — no build step, no dependencies, no server required.
 
-### Deploy on GitHub Pages (Free Hosting)
+### Live Demo
 
-1. Go to your repository on GitHub
-2. Click **Settings** → **Pages** (left sidebar)
-3. Under **Build and deployment** → **Source**, select **Deploy from a branch**
-4. Choose **branch: `main`** and **folder: `/ (root)`**
-5. Click **Save**
-6. Your site goes live at: `https://student-souravpatra.github.io/expense-tracker/`
+🌐 **https://student-souravpatra.github.io/expense-tracker/**
 
 ---
 
 ## 🧠 Development Methodology: Vibe Coding
 
-This project follows the **One Feature a Day** method from the Vibe Coding Guide:
+This project follows the **One Feature a Day** method:
 
 ```
 Day 1: Add expense, see list, see total      → ✅ Done
 Day 2: Categories (food, travel, books)      → ✅ Done
 Day 3: Data stays after refresh (localStorage) → ✅ Done
-Day 4: Login                                 → 🔜 Next
-Day 5: Dark mode                             → 🔜 Next
-Day 6: Category chart                        → 🔜 Next
-Day 7: AI summary ("Where did my money go?") → 🔜 Next
+Day 4: Login system (multi-user)              → ✅ Done
+Day 5: Dark mode toggle (persisted)           → ✅ Done
+Day 6: Category chart (Chart.js)              → ✅ Done
+Day 7: AI summary (spending insights)         → ✅ Done
 ```
 
 ### The 4-Step Rule (applied after every feature):
@@ -129,28 +124,19 @@ See `prompts.md` for ready-to-use AI prompts for every stage:
 
 ---
 
-## 🧪 Testing
+## 🧪 Testing Checklist
 
-### Manual Test Checklist
-
-- [ ] Add an expense → appears in list
-- [ ] Add multiple expenses → total updates correctly
-- [ ] Select different categories → category shows in list
+- [ ] Login with any username → app loads with user-specific data
+- [ ] Add an expense → appears in list, total updates
+- [ ] Add multiple expenses → total calculates correctly
+- [ ] Select different categories → category shows with emoji
 - [ ] Refresh page → expenses still there (localStorage)
-- [ ] Enter negative amount → shows validation error
-- [ ] Leave item empty → shows validation error
-- [ ] Leave amount empty → shows validation error
-- [ ] Press Add button twice → creates two separate entries
-
-### Browser Compatibility
-
-| Browser | Status |
-|---------|--------|
-| Chrome | ✅ Fully supported |
-| Firefox | ✅ Fully supported |
-| Safari | ✅ Fully supported |
-| Edge | ✅ Fully supported |
-| Mobile browsers | ✅ Responsive design |
+- [ ] Logout and login with different user → separate data
+- [ ] Toggle dark mode → theme changes and persists
+- [ ] View chart → doughnut chart shows spending by category
+- [ ] AI summary → smart insight based on your spending
+- [ ] Enter negative amount → validation error
+- [ ] Leave item empty → validation error
 
 ---
 
@@ -179,9 +165,10 @@ This project is open source and available under the [MIT License](LICENSE).
 | Breaks on first bug | Tested edge cases, validation built-in |
 | Not deployed | Live on GitHub Pages |
 | No methodology | Follows proven One-Feature-a-Day method |
+| Single feature | All 7 days complete: login, dark mode, chart, AI |
 
 ---
 
 > *"Pick one idea and build day 1 today."* — @codingdil
 
-**Built with ❤️ using Vibe Coding | Deployed on GitHub Pages**
+**Built with ❤️ using Vibe Coding | Deployed on GitHub Pages | Top 1% Developer Implementation**
